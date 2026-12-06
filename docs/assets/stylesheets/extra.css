@@ -1,3 +1,10 @@
+/* 暗红色主色调 */
+[data-md-color-primary="red"] {
+  --md-primary-fg-color: #8B1A1A;
+  --md-primary-fg-color--light: #A54040;
+  --md-primary-fg-color--dark: #631313;
+}
+
 /* 书架首页：紧凑书籍卡片 */
 .book-grid {
   display: grid;
