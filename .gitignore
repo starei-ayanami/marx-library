@@ -1,0 +1,12 @@
+# 构建产物
+site/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统文件
+Thumbs.db
+.DS_Store
