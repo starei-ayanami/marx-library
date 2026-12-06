@@ -5,12 +5,56 @@
   --md-primary-fg-color--dark: #631313;
 }
 
+/* 首页：隐藏左侧导航栏，让内容与页眉书籍标识对齐 */
+body:has(.hero) .md-sidebar {
+  display: none !important;
+}
+
+/* 书架首页：标题在左、装饰图在右 */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+  margin: 1rem 0 2rem;
+}
+.hero-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.hero-text h1 {
+  margin: 0 0 0.4rem;
+}
+.hero-sub {
+  margin: 0;
+  color: var(--md-default-fg-color--light);
+  font-size: 1rem;
+}
+.hero-img {
+  width: 300px;
+  max-width: 26vw;
+  flex-shrink: 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+}
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hero-img {
+    width: 100%;
+    max-width: 480px;
+  }
+}
+
 /* 书架首页：紧凑书籍卡片 */
 .book-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   gap: 1rem;
-  margin: 1rem 0 2rem;
+  margin: 1rem auto 2rem;
+  max-width: 61rem;
 }
 .book-card {
   display: flex;
@@ -96,4 +140,24 @@
   display: flex;
   gap: 0.5rem;
   flex-shrink: 0;
+}
+
+/* 分册卷：上/下、一/二/三 多册布局 */
+.volume-actions.volume-parts {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.4rem;
+}
+.volume-part {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.volume-part-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--md-default-fg-color--light);
+  min-width: 1.4rem;
+  text-align: center;
 }

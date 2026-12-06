@@ -10,3 +10,8 @@ venv/
 # 系统文件
 Thumbs.db
 .DS_Store
+
+# 调试临时文件
+_*.txt
+_shot.png
+_edgeprof/
