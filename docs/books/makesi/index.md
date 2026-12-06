@@ -21,7 +21,7 @@
   </div>
   <div class="volume-actions">
     <a class="md-button md-button--primary" href="../../pdfjs/web/viewer.html?file=../../downloads/马克思恩格斯选集第一卷.pdf" target="_blank">在线阅读</a>
-    <a class="md-button" href="../../downloads/马克思恩格斯选集第一卷.pdf">下载 PDF</a>
+    <a class="md-button" href="../../downloads/马克思恩格斯选集第一卷.pdf" download>下载 PDF</a>
   </div>
 </div>
 
@@ -32,7 +32,7 @@
   </div>
   <div class="volume-actions">
     <a class="md-button md-button--primary" href="../../pdfjs/web/viewer.html?file=../../downloads/马克思恩格斯选集第二卷.pdf" target="_blank">在线阅读</a>
-    <a class="md-button" href="../../downloads/马克思恩格斯选集第二卷.pdf">下载 PDF</a>
+    <a class="md-button" href="../../downloads/马克思恩格斯选集第二卷.pdf" download>下载 PDF</a>
   </div>
 </div>
 
@@ -43,7 +43,7 @@
   </div>
   <div class="volume-actions">
     <a class="md-button md-button--primary" href="../../pdfjs/web/viewer.html?file=../../downloads/马克思恩格斯选集第三卷.pdf" target="_blank">在线阅读</a>
-    <a class="md-button" href="../../downloads/马克思恩格斯选集第三卷.pdf">下载 PDF</a>
+    <a class="md-button" href="../../downloads/马克思恩格斯选集第三卷.pdf" download>下载 PDF</a>
   </div>
 </div>
 
@@ -54,7 +54,7 @@
   </div>
   <div class="volume-actions">
     <a class="md-button md-button--primary" href="../../pdfjs/web/viewer.html?file=../../downloads/马克思恩格斯选集第四卷.pdf" target="_blank">在线阅读</a>
-    <a class="md-button" href="../../downloads/马克思恩格斯选集第四卷.pdf">下载 PDF</a>
+    <a class="md-button" href="../../downloads/马克思恩格斯选集第四卷.pdf" download>下载 PDF</a>
   </div>
 </div>
 
